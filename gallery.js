@@ -7,14 +7,14 @@ const counter = document.getElementById("photoCounter");
 const caption = document.getElementById("photoCaption");
 
 const photos = [
-    { src: "images/photo1.jpg", caption: "A beautiful memory❤️" },
-    { src: "images/photo2.jpg", caption: "A special memory🥰" },
-    { src: "images/photo3.jpg", caption: "A happy moment🤗" },
-    { src: "images/photo4.jpg", caption: "A beautiful capture📷" },
-    { src: "images/photo5.jpg", caption: "Artist 😅" },
-    { src: "images/photo6.jpg", caption: "A special unforgottable day💌" },
-    { src: "images/photo7.jpg", caption: "Old collection💕" },
-    { src: "images/photo8.jpg", caption: "Forever bond😘" }
+    { src: "photo1.jpg", caption: "A beautiful memory❤️" },
+    { src: "photo2.jpg", caption: "A special memory🥰" },
+    { src: "photo3.jpg", caption: "A happy moment🤗" },
+    { src: "photo4.jpg", caption: "A beautiful capture📷" },
+    { src: "photo5.jpg", caption: "Artist 😅" },
+    { src: "photo6.jpg", caption: "A special unforgottable day💌" },
+    { src: "photo7.jpg", caption: "Old collection💕" },
+    { src: "photo8.jpg", caption: "Forever bond😘" }
 ];
 
 let width = window.innerWidth;
