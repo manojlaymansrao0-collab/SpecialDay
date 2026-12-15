@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow: hidden;
+    background: #030817;
+    color: #ffffff;
+    font-family: 'DM Sans', sans-serif;
+    position: relative;
+}
+
+/* Star canvas */
+
+#stars {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* Galaxy background */
+
+.nebula {
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    filter: blur(110px);
+    opacity: 0.18;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.nebula-one {
+    background: #164bba;
+    top: -250px;
+    left: -150px;
+}
+
+.nebula-two {
+    background: #572aab;
+    bottom: -350px;
+    right: -150px;
+}
+
+/* Main content */
+
+.welcome-container {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    animation: appear 1.5s ease forwards;
+}
+
+.small-heading {
+    color: #8ba8df;
+    font-size: 10px;
+    letter-spacing: 5px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.small-heading span {
+    width: 30px;
+    height: 1px;
+    background: #678bd2;
+}
+
+.star-icon {
+    color: #a9c9ff;
+    font-size: 35px;
+    margin-bottom: 22px;
+    text-shadow: 0 0 25px #629eff;
+    animation: glow 3s infinite alternate;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(45px, 7vw, 82px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -1px;
+}
+
+h1 span {
+    color: #9fc6ff;
+    font-style: italic;
+    text-shadow: 0 0 30px #416cbd55;
+}
+
+.intro {
+    max-width: 430px;
+    color: #a6b4ce;
+    font-size: 14px;
+    line-height: 2;
+    font-weight: 300;
+    margin-top: 28px;
+}
+
+.wish {
+    color: #d5e1f5;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic;
+    margin-top: 22px;
+    max-width: 450px;
+}
+
+/* Button */
+
+button {
+    margin-top: 42px;
+    padding: 17px 28px;
+    border: 1px solid #6d92ce;
+    border-radius: 8px;
+    background: #10234566;
+    color: #e8f1ff;
+    font-size: 10px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    transition: 0.4s ease;
+}
+
+button:hover {
+    background: #244b87;
+    box-shadow: 0 0 35px #467bd966;
+    transform: translateY(-4px);
+}
+
+.arrow {
+    font-size: 18px;
+}
+
+/* Footer */
+
+.bottom-note {
+    position: absolute;
+    bottom: 35px;
+    color: #7184a8;
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.bottom-note span {
+    color: #8ebaff;
+    padding: 0 8px;
+}
+
+/* Entrance animation */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        opacity: 0.5;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+}
+
+/* Transition */
+
+.transition-overlay {
+    position: fixed;
+    inset: 0;
+    background: #020614;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: 1s ease;
+}
+
+.transition-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.transition-text {
+    color: #a9c9ff;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+    .small-heading {
+        font-size: 8px;
+        letter-spacing: 3px;
+        gap: 8px;
+    }
+
+    .small-heading span {
+        width: 18px;
+    }
+
+    .intro {
+        font-size: 13px;
+    }
+
+    .wish {
+        font-size: 18px;
+    }
+}
